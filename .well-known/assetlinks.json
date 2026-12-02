@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.mpflemedia_ux.twa",
+        "sha256_cert_fingerprints": ["3F:4F:60:28:39:43:D4:CA:BD:91:2D:8E:48:D5:86:1A:FC:ED:47:98:DF:63:9B:36:3E:8B:2C:63:9F:62:10:C4"]
+      }
+    }]
