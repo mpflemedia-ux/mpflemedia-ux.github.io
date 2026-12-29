@@ -1,8 +1,26 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.mpflemedia_ux.twa",
-        "sha256_cert_fingerprints": ["3F:4F:60:28:39:43:D4:CA:BD:91:2D:8E:48:D5:86:1A:FC:ED:47:98:DF:63:9B:36:3E:8B:2C:63:9F:62:10:C4"]
-      }
-    }]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.mpflemedia_ux.twa",
+      "sha256_cert_fingerprints": [
+        "3F:4F:60:28:39:43:D4:CA:BD:91:2D:8E:48:D5:86:1A:FC:ED:47:98:DF:63:9B:36:3E:8B:2C:63:9F:62:10:C4"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "my.rtconnect.penchala",
+      "sha256_cert_fingerprints": [
+        "92:53:9E:E9:97:4E:11:4A:16:C8:E8:F4:37:A5:4B:53:2F:E8:82:C8:E3:95:51:9D:5C:EE:87:12:40:93:70:4C"
+      ]
+    }
+  }
+]
